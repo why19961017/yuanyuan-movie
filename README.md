@@ -9,6 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/why19961017/yuanyuan-movie/releases/latest">
+    <img src="https://img.shields.io/badge/下载最新%20APK-v2.3.42-1668E8?style=for-the-badge&logo=android&logoColor=white" alt="下载最新 APK" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Version-2.3.42-1668E8?style=flat-square" alt="Version 2.3.42" />
   <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/Kotlin-1.9.23-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
@@ -17,6 +23,10 @@
 </p>
 
 ---
+
+## 直接下载安装
+
+无需编译源码，前往 **[GitHub Releases（最新版）](https://github.com/why19961017/yuanyuan-movie/releases/latest)** 直接下载 `yuanyuan-movie-v2.3.42.apk` 即可在 Android 7.0+ 手机或 Android TV 上安装使用。
 
 ## 项目简介
 
