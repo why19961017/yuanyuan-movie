@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink_bg">#F8F3E9</color>
+    <color name="ink_surface">#FFFCF6</color>
+    <color name="ink_surface_2">#FFF8EB</color>
+    <color name="ink_surface_3">#EDE1CF</color>
+    <color name="ink_stroke">#DDCEB9</color>
+    <color name="gold">#9A512B</color>
+    <color name="gold_text">#884122</color>
+    <color name="gold_deep">#A5522E</color>
+    <color name="gold_soft">#3CC47D51</color>
+    <color name="gold_line">#B77043</color>
+    <color name="text_primary">#2F2922</color>
+    <color name="text_secondary">#645647</color>
+    <color name="text_tertiary">#766653</color>
+    <color name="text_disabled">#847766</color>
+    <color name="green">#236044</color>
+    <color name="red">#A53E3D</color>
+    <color name="glass">#F8FFFCF6</color>
+    <color name="glass_bright">#33C99B6E</color>
+    <color name="ripple">#26A35731</color>
+    <color name="profile_cache_icon">#A94651</color>
+    <color name="profile_about_icon">#365F84</color>
+</resources>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:id="@+id/tvSourceTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="添加片源"
+        android:textColor="?attr/yyTextPrimary"
+        android:textSize="17sp" />
+
+    <EditText
+        android:id="@+id/inputName"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="14dp"
+        android:background="?attr/yyBgSearch"
+        android:hint="片源名称，如 非凡资源"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:singleLine="true"
+        android:textColor="?attr/yyTextPrimary"
+        android:textColorHint="?attr/yyTextTertiary"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/inputApi"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="10dp"
+        android:background="?attr/yyBgSearch"
+        android:hint="影视接口、M3U 片单或播放直链"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:singleLine="true"
+        android:textColor="?attr/yyTextPrimary"
+        android:textColorHint="?attr/yyTextTertiary"
+        android:textSize="13sp" />
+
+    <CheckBox
+        android:id="@+id/checkSportsSource"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:buttonTint="?attr/yyAccent"
+        android:minHeight="48dp"
+        android:text="体育片单或体育直链"
+        android:textColor="?attr/yyTextPrimary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/tvTip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textColor="?attr/yyRed"
+        android:textSize="11sp"
+        android:visibility="gone" />
+</LinearLayout>

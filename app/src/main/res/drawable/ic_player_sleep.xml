@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modified from Google Material Icons Round 4.0.0 / image/timer / 24px.svg.
+     SVG to Android VectorDrawable, non-rendered placeholders omitted, white base for tint.
+     See assets/third_party/material-design-icons/LICENSE.txt (Apache-2.0). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M14 1 h-4 c-0.55 0 -1 0.45 -1 1 s0.45 1 1 1 h4 c0.55 0 1 -0.45 1 -1 s-0.45 -1 -1 -1 zm-2 13 c0.55 0 1 -0.45 1 -1 V9 c0 -0.55 -0.45 -1 -1 -1 s-1 0.45 -1 1 v4 c0 0.55 0.45 1 1 1 zm7.03 -6.61 l0.75 -0.75 c0.38 -0.38 0.39 -1.01 0 -1.4 l-0.01 -0.01 c-0.39 -0.39 -1.01 -0.38 -1.4 0 l-0.75 0.75 C16.07 4.74 14.12 4 12 4 c-4.8 0 -8.88 3.96 -9 8.76 C2.87 17.84 6.94 22 12 22 c4.98 0 9 -4.03 9 -9 0 -2.12 -0.74 -4.07 -1.97 -5.61 zM12 20 c-3.87 0 -7 -3.13 -7 -7 s3.13 -7 7 -7 7 3.13 7 7 -3.13 7 -7 7 z" />
+</vector>

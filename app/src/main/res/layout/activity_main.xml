@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/yyBg">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/blurContentHost"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.yuanyuan.movie.ui.AmbientBackdropView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+
+        <FrameLayout
+            android:id="@+id/fragmentContainer"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintWidth_max="@dimen/catalog_max_width" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- 底部柔和暗角渐隐，衬托悬浮液态毛玻璃 Dock -->
+    <View
+        android:id="@+id/dockFade"
+        android:layout_width="match_parent"
+        android:layout_height="112dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:background="?attr/yyBgDockFade"
+        android:clickable="false"
+        android:focusable="false"
+        android:importantForAccessibility="no" />
+
+    <com.yuanyuan.movie.ui.GlassBlurView
+        android:id="@+id/dockBlur"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintWidth_max="@dimen/dock_max_width"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="12dp"
+        android:elevation="16dp">
+
+        <View
+            android:id="@+id/navIndicator"
+            android:layout_width="76dp"
+            android:layout_height="52dp"
+            android:layout_gravity="center_vertical|start"
+            android:layout_marginStart="6dp"
+            android:background="?attr/yyBgNavPill"
+            android:clickable="false"
+            android:focusable="false"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:id="@+id/bottomBar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:paddingStart="6dp"
+            android:paddingEnd="6dp">
+
+            <LinearLayout
+                android:id="@+id/navHome"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/nav_home"
+                android:focusable="true"
+                android:gravity="center"
+                android:nextFocusRight="@+id/navSearch"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivHome"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_home"
+                    app:tint="?attr/yyAccentText" />
+
+                <TextView
+                    android:id="@+id/tvHome"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:fontFamily="sans-serif-medium"
+                    android:includeFontPadding="false"
+                    android:text="@string/nav_home"
+                    android:textColor="?attr/yyAccentText"
+                    android:textSize="@dimen/nav_label_size" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/navSearch"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/nav_search"
+                android:focusable="true"
+                android:gravity="center"
+                android:nextFocusLeft="@+id/navHome"
+                android:nextFocusRight="@+id/navLibrary"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivSearch"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:alpha="0.78"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_search"
+                    app:tint="?attr/yyTextSecondary" />
+
+                <TextView
+                    android:id="@+id/tvSearch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:includeFontPadding="false"
+                    android:text="@string/nav_search"
+                    android:textColor="?attr/yyTextSecondary"
+                    android:textSize="@dimen/nav_label_size" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/navLibrary"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/nav_library"
+                android:focusable="true"
+                android:gravity="center"
+                android:nextFocusLeft="@+id/navSearch"
+                android:nextFocusRight="@+id/navProfile"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivLibrary"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:alpha="0.78"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_download"
+                    app:tint="?attr/yyTextSecondary" />
+
+                <TextView
+                    android:id="@+id/tvLibrary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:includeFontPadding="false"
+                    android:text="@string/nav_library"
+                    android:textColor="?attr/yyTextSecondary"
+                    android:textSize="@dimen/nav_label_size" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/navProfile"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:clickable="true"
+                android:contentDescription="@string/nav_profile"
+                android:focusable="true"
+                android:gravity="center"
+                android:nextFocusLeft="@+id/navLibrary"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivProfile"
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:alpha="0.78"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_nav_profile"
+                    app:tint="?attr/yyTextSecondary" />
+
+                <TextView
+                    android:id="@+id/tvProfile"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:includeFontPadding="false"
+                    android:text="@string/nav_profile"
+                    android:textColor="?attr/yyTextSecondary"
+                    android:textSize="@dimen/nav_label_size" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.yuanyuan.movie.ui.GlassBlurView>
+</androidx.constraintlayout.widget.ConstraintLayout>

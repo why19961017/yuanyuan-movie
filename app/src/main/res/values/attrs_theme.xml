@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="yyBg" format="color|reference" />
+    <attr name="yySurface" format="color|reference" />
+    <attr name="yySurface2" format="color|reference" />
+    <attr name="yySurface3" format="color|reference" />
+    <attr name="yyStroke" format="color|reference" />
+
+    <attr name="yyAccent" format="color|reference" />
+    <attr name="yyAccentText" format="color|reference" />
+    <attr name="yyAccentDeep" format="color|reference" />
+    <attr name="yyAccentSoft" format="color|reference" />
+    <attr name="yyAccentLine" format="color|reference" />
+    <attr name="yyOnAccent" format="color|reference" />
+
+    <attr name="yyTextPrimary" format="color|reference" />
+    <attr name="yyTextSecondary" format="color|reference" />
+    <attr name="yyTextTertiary" format="color|reference" />
+    <attr name="yyTextDisabled" format="color|reference" />
+
+    <attr name="yyGreen" format="color|reference" />
+    <attr name="yyRed" format="color|reference" />
+    <attr name="yyGlass" format="color|reference" />
+    <attr name="yyGlassBright" format="color|reference" />
+    <attr name="yyRipple" format="color|reference" />
+    <attr name="yyProfileCacheIcon" format="color|reference" />
+    <attr name="yyProfileAboutIcon" format="color|reference" />
+    <attr name="yyAvatarBorder" format="color|reference" />
+    <attr name="yyHomeAvatarElevation" format="dimension|reference" />
+    <attr name="yyProfileAvatarElevation" format="dimension|reference" />
+
+    <attr name="yyBgAccentBar" format="reference" />
+    <attr name="yyBgBadge" format="reference" />
+    <attr name="yyBgButtonGhost" format="reference" />
+    <attr name="yyBgButtonPrimary" format="reference" />
+    <attr name="yyBgCard" format="reference" />
+    <attr name="yyBgChip" format="reference" />
+    <attr name="yyBgChipAccent" format="reference" />
+    <attr name="yyBgCircleGlass" format="reference" />
+    <attr name="yyBgDockFade" format="reference" />
+    <attr name="yyBgTopFade" format="reference" />
+    <attr name="yyBgDot" format="reference" />
+    <attr name="yyBgDotDim" format="reference" />
+    <attr name="yyBgEpisode" format="reference" />
+    <attr name="yyBgEpisodeSelected" format="reference" />
+    <attr name="yyBgGlassDialog" format="reference" />
+    <attr name="yyBgHeroBadge" format="reference" />
+    <attr name="yyHeroBadgeText" format="color|reference" />
+    <attr name="yyBgHomeAvatar" format="reference" />
+    <attr name="yyBgIconBadgeAmber" format="reference" />
+    <attr name="yyBgIconBadgeBlue" format="reference" />
+    <attr name="yyBgIconBadgeRose" format="reference" />
+    <attr name="yyBgIconBadgeTeal" format="reference" />
+    <attr name="yyBgNavPill" format="reference" />
+    <attr name="yyBgPosterPlaceholder" format="reference" />
+    <attr name="yyBgRank" format="reference" />
+    <attr name="yyBgSearch" format="reference" />
+    <attr name="yyBgSearchFocused" format="reference" />
+    <attr name="yyBgSegmentedPill" format="reference" />
+    <attr name="yyBgSegmentedTrack" format="reference" />
+</resources>

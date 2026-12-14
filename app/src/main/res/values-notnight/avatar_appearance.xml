@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="avatar_border">#EBC8A9</color>
+    <dimen name="home_avatar_elevation">0dp</dimen>
+    <dimen name="profile_avatar_elevation">0dp</dimen>
+</resources>

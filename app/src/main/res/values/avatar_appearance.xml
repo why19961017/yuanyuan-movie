@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="bg_home_avatar">@drawable/bg_circle_glass</item>
+    <color name="avatar_border">@color/gold_line</color>
+    <dimen name="home_avatar_elevation">4dp</dimen>
+    <dimen name="profile_avatar_elevation">6dp</dimen>
+</resources>

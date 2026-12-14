@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  网络安全配置说明：
+  本应用支持用户自由添加任意第三方 Apple CMS 采集源，同时在播放/封面加载及局域网 DLNA 投屏
+  （CastManager / CastRelay 访问局域网 IP 与本地中继端口）场景中，目标域名与 IP 均无法静态枚举。
+  为避免误拦截用户自建片源或导致局域网投屏与 HTTP 分片失效，此处保留 base-config 的明文放行，
+  并仅信任系统证书（不信任用户自装 CA）。
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

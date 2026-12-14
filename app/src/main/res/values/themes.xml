@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="drawable" name="bg_dock_fade">@drawable/bg_hero_gradient</item>
+
+    <style name="Theme.Yuanyuan" parent="Theme.Yuanyuan.LiquidGlass" />
+
+    <!-- 主题 1（默认）：浅色液态玻璃 -->
+    <style name="Theme.Yuanyuan.LiquidGlass" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/lg_accent</item>
+        <item name="colorOnPrimary">@color/lg_on_accent</item>
+        <item name="colorSecondary">@color/lg_accent_deep</item>
+        <item name="colorSurface">@color/lg_surface_2</item>
+        <item name="colorOnSurface">@color/lg_text_primary</item>
+        <item name="android:colorBackground">@color/lg_bg</item>
+        <item name="android:windowBackground">@color/lg_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/lg_text_primary</item>
+        <item name="android:textColorSecondary">@color/lg_text_secondary</item>
+        <item name="materialAlertDialogTheme">@style/Dialog.Yuanyuan.LiquidGlass</item>
+        <item name="bottomSheetDialogTheme">@style/Sheet.Yuanyuan.LiquidGlass</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <item name="yyBg">@color/lg_bg</item>
+        <item name="yySurface">@color/lg_surface</item>
+        <item name="yySurface2">@color/lg_surface_2</item>
+        <item name="yySurface3">@color/lg_surface_3</item>
+        <item name="yyStroke">@color/lg_stroke</item>
+        <item name="yyAccent">@color/lg_accent</item>
+        <item name="yyAccentText">@color/lg_accent_text</item>
+        <item name="yyAccentDeep">@color/lg_accent_deep</item>
+        <item name="yyAccentSoft">@color/lg_accent_soft</item>
+        <item name="yyAccentLine">@color/lg_accent_line</item>
+        <item name="yyOnAccent">@color/lg_on_accent</item>
+        <item name="yyTextPrimary">@color/lg_text_primary</item>
+        <item name="yyTextSecondary">@color/lg_text_secondary</item>
+        <item name="yyTextTertiary">@color/lg_text_tertiary</item>
+        <item name="yyTextDisabled">@color/lg_text_disabled</item>
+        <item name="yyGreen">@color/lg_green</item>
+        <item name="yyRed">@color/lg_red</item>
+        <item name="yyGlass">@color/lg_glass</item>
+        <item name="yyGlassBright">@color/lg_glass_bright</item>
+        <item name="yyRipple">@color/lg_ripple</item>
+        <item name="yyProfileCacheIcon">@color/lg_profile_cache_icon</item>
+        <item name="yyProfileAboutIcon">@color/lg_profile_about_icon</item>
+        <item name="yyAvatarBorder">@color/lg_avatar_border</item>
+        <item name="yyHomeAvatarElevation">@dimen/lg_home_avatar_elevation</item>
+        <item name="yyProfileAvatarElevation">@dimen/lg_profile_avatar_elevation</item>
+
+        <item name="yyBgAccentBar">@drawable/bg_lg_accent_bar</item>
+        <item name="yyBgBadge">@drawable/bg_lg_badge</item>
+        <item name="yyBgButtonGhost">@drawable/bg_lg_button_ghost</item>
+        <item name="yyBgButtonPrimary">@drawable/bg_lg_button_primary</item>
+        <item name="yyBgCard">@drawable/bg_lg_card</item>
+        <item name="yyBgChip">@drawable/bg_lg_chip</item>
+        <item name="yyBgChipAccent">@drawable/bg_lg_chip_accent</item>
+        <item name="yyBgCircleGlass">@drawable/bg_lg_circle_glass</item>
+        <item name="yyBgDockFade">@drawable/bg_lg_dock_fade</item>
+        <item name="yyBgTopFade">@drawable/bg_lg_top_fade</item>
+        <item name="yyBgDot">@drawable/bg_lg_dot</item>
+        <item name="yyBgDotDim">@drawable/bg_lg_dot_dim</item>
+        <item name="yyBgEpisode">@drawable/bg_lg_episode</item>
+        <item name="yyBgEpisodeSelected">@drawable/bg_lg_episode_selected</item>
+        <item name="yyBgGlassDialog">@drawable/bg_lg_glass_dialog</item>
+        <item name="yyBgHeroBadge">@drawable/bg_lg_hero_badge</item>
+        <item name="yyHeroBadgeText">@color/lg_on_accent</item>
+        <item name="yyBgHomeAvatar">@drawable/bg_lg_home_avatar</item>
+        <item name="yyBgIconBadgeAmber">@drawable/bg_lg_icon_badge_amber</item>
+        <item name="yyBgIconBadgeBlue">@drawable/bg_lg_icon_badge_blue</item>
+        <item name="yyBgIconBadgeRose">@drawable/bg_lg_icon_badge_rose</item>
+        <item name="yyBgIconBadgeTeal">@drawable/bg_lg_icon_badge_teal</item>
+        <item name="yyBgNavPill">@drawable/bg_lg_nav_pill</item>
+        <item name="yyBgPosterPlaceholder">@drawable/bg_lg_poster_placeholder</item>
+        <item name="yyBgRank">@drawable/bg_lg_rank</item>
+        <item name="yyBgSearch">@drawable/bg_lg_search</item>
+        <item name="yyBgSearchFocused">@drawable/bg_lg_search_focused</item>
+        <item name="yyBgSegmentedPill">@drawable/bg_lg_segmented_pill</item>
+        <item name="yyBgSegmentedTrack">@drawable/bg_lg_segmented_track</item>
+    </style>
+
+    <!-- 主题 2：温润奶油白 -->
+    <style name="Theme.Yuanyuan.Cream" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnPrimary">#1A0E05</item>
+        <item name="colorSecondary">@color/gold_deep</item>
+        <item name="colorSurface">@color/ink_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/ink_bg</item>
+        <item name="android:windowBackground">@color/ink_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        <item name="materialAlertDialogTheme">@style/Dialog.Yuanyuan</item>
+        <item name="bottomSheetDialogTheme">@style/Sheet.Yuanyuan</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+        <item name="yyBg">@color/ink_bg</item>
+        <item name="yySurface">@color/ink_surface</item>
+        <item name="yySurface2">@color/ink_surface_2</item>
+        <item name="yySurface3">@color/ink_surface_3</item>
+        <item name="yyStroke">@color/ink_stroke</item>
+        <item name="yyAccent">@color/gold</item>
+        <item name="yyAccentText">@color/gold_text</item>
+        <item name="yyAccentDeep">@color/gold_deep</item>
+        <item name="yyAccentSoft">@color/gold_soft</item>
+        <item name="yyAccentLine">@color/gold_line</item>
+        <item name="yyOnAccent">#1B0F05</item>
+        <item name="yyTextPrimary">@color/text_primary</item>
+        <item name="yyTextSecondary">@color/text_secondary</item>
+        <item name="yyTextTertiary">@color/text_tertiary</item>
+        <item name="yyTextDisabled">@color/text_disabled</item>
+        <item name="yyGreen">@color/green</item>
+        <item name="yyRed">@color/red</item>
+        <item name="yyGlass">@color/glass</item>
+        <item name="yyGlassBright">@color/glass_bright</item>
+        <item name="yyRipple">@color/ripple</item>
+        <item name="yyProfileCacheIcon">@color/profile_cache_icon</item>
+        <item name="yyProfileAboutIcon">@color/profile_about_icon</item>
+        <item name="yyAvatarBorder">@color/avatar_border</item>
+        <item name="yyHomeAvatarElevation">@dimen/home_avatar_elevation</item>
+        <item name="yyProfileAvatarElevation">@dimen/profile_avatar_elevation</item>
+
+        <item name="yyBgAccentBar">@drawable/bg_accent_bar</item>
+        <item name="yyBgBadge">@drawable/bg_badge</item>
+        <item name="yyBgButtonGhost">@drawable/bg_button_ghost</item>
+        <item name="yyBgButtonPrimary">@drawable/bg_button_gold</item>
+        <item name="yyBgCard">@drawable/bg_card</item>
+        <item name="yyBgChip">@drawable/bg_chip</item>
+        <item name="yyBgChipAccent">@drawable/bg_chip_gold</item>
+        <item name="yyBgCircleGlass">@drawable/bg_circle_glass</item>
+        <item name="yyBgDockFade">@drawable/bg_dock_fade</item>
+        <item name="yyBgTopFade">@drawable/bg_cream_top_fade</item>
+        <item name="yyBgDot">@drawable/bg_dot</item>
+        <item name="yyBgDotDim">@drawable/bg_dot_dim</item>
+        <item name="yyBgEpisode">@drawable/bg_episode</item>
+        <item name="yyBgEpisodeSelected">@drawable/bg_episode_selected</item>
+        <item name="yyBgGlassDialog">@drawable/bg_glass_dialog</item>
+        <item name="yyBgHeroBadge">@drawable/bg_chip_gold</item>
+        <item name="yyHeroBadgeText">@color/gold_text</item>
+        <item name="yyBgHomeAvatar">@drawable/bg_home_avatar</item>
+        <item name="yyBgIconBadgeAmber">@drawable/bg_icon_badge_amber</item>
+        <item name="yyBgIconBadgeBlue">@drawable/bg_icon_badge_blue</item>
+        <item name="yyBgIconBadgeRose">@drawable/bg_icon_badge_rose</item>
+        <item name="yyBgIconBadgeTeal">@drawable/bg_icon_badge_teal</item>
+        <item name="yyBgNavPill">@drawable/bg_nav_pill</item>
+        <item name="yyBgPosterPlaceholder">@drawable/bg_poster_placeholder</item>
+        <item name="yyBgRank">@drawable/bg_rank</item>
+        <item name="yyBgSearch">@drawable/bg_search</item>
+        <item name="yyBgSearchFocused">@drawable/bg_search_focused</item>
+        <item name="yyBgSegmentedPill">@drawable/bg_segmented_pill</item>
+        <item name="yyBgSegmentedTrack">@drawable/bg_segmented_track</item>
+    </style>
+
+    <!-- 主题 3：暗夜曜石毛玻璃 -->
+    <style name="Theme.Yuanyuan.Obsidian" parent="Theme.Yuanyuan.Cream">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="yyBgTopFade">@drawable/bg_obsidian_top_fade</item>
+    </style>
+
+    <style name="Theme.Yuanyuan.Splash" parent="Theme.Yuanyuan.LiquidGlass">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Theme.Yuanyuan.Player" parent="Theme.Yuanyuan.Obsidian">
+        <item name="android:windowBackground">@color/black</item>
+    </style>
+
+    <style name="Anim.AppleDialog" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/apple_dialog_in</item>
+        <item name="android:windowExitAnimation">@anim/apple_dialog_out</item>
+    </style>
+
+    <style name="Dialog.Yuanyuan.LiquidGlass" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/lg_surface_2</item>
+        <item name="colorPrimary">@color/lg_accent</item>
+        <item name="colorOnSurface">@color/lg_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/lg_text_secondary</item>
+        <item name="android:windowBackground">@drawable/bg_lg_glass_dialog</item>
+        <item name="android:windowAnimationStyle">@style/Anim.AppleDialog</item>
+    </style>
+
+    <style name="Sheet.Yuanyuan.LiquidGlass" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/SheetStyle.Yuanyuan.LiquidGlass</item>
+        <item name="colorSurface">@color/lg_surface_2</item>
+    </style>
+
+    <style name="SheetStyle.Yuanyuan.LiquidGlass" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/lg_surface_2</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.Sheet</item>
+    </style>
+
+    <style name="Dialog.Yuanyuan" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/ink_surface_2</item>
+        <item name="colorPrimary">@color/gold</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="android:windowBackground">@drawable/bg_glass_dialog</item>
+        <item name="android:windowAnimationStyle">@style/Anim.AppleDialog</item>
+    </style>
+
+    <style name="Sheet.Yuanyuan" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/SheetStyle.Yuanyuan</item>
+        <item name="colorSurface">@color/ink_surface_2</item>
+    </style>
+
+    <style name="SheetStyle.Yuanyuan" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/ink_surface_2</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.Sheet</item>
+    </style>
+
+    <style name="Shape.Sheet" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSizeTopLeft">28dp</item>
+        <item name="cornerSizeTopRight">28dp</item>
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <style name="Shape.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Shape.SkinHero" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">22dp</item>
+    </style>
+
+    <style name="Shape.Poster" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="Shape.PosterLarge" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="Shape.Chip" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+
+    <style name="Text.Display" parent="">
+        <item name="android:textColor">?attr/yyTextPrimary</item>
+        <item name="android:textSize">30sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">-0.025</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Title" parent="">
+        <item name="android:textColor">?attr/yyTextPrimary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.015</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Section" parent="">
+        <item name="android:textColor">?attr/yyTextPrimary</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">-0.01</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Text.Body" parent="">
+        <item name="android:textColor">?attr/yyTextSecondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">5dp</item>
+    </style>
+
+    <style name="Text.Caption" parent="">
+        <item name="android:textColor">?attr/yyTextTertiary</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Widget.Chip" parent="">
+        <item name="android:background">?attr/yyBgChip</item>
+        <item name="android:textColor">?attr/yyTextSecondary</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingLeft">15dp</item>
+        <item name="android:paddingRight">15dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.Chip.Gold" parent="Widget.Chip">
+        <item name="android:background">?attr/yyBgChipAccent</item>
+        <item name="android:textColor">?attr/yyAccentText</item>
+    </style>
+
+    <style name="Widget.Button.Gold" parent="">
+        <item name="android:background">?attr/yyBgButtonPrimary</item>
+        <item name="android:textColor">?attr/yyOnAccent</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:minHeight">50dp</item>
+    </style>
+
+    <style name="Widget.Button.Ghost" parent="">
+        <item name="android:background">?attr/yyBgButtonGhost</item>
+        <item name="android:textColor">?attr/yyTextPrimary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:minHeight">50dp</item>
+    </style>
+
+    <style name="Theme.Yuanyuan.PlayerPanel" parent="Theme.Material3.Dark.Dialog">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:colorAccent">@color/gold</item>
+        <item name="colorPrimary">@color/gold</item>
+        <item name="android:windowMinWidthMajor">0dp</item>
+        <item name="android:windowMinWidthMinor">0dp</item>
+        <item name="android:windowAnimationStyle">@style/Anim.AppleDialog</item>
+    </style>
+</resources>

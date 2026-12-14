@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 实心球面蓝主按钮：无外环分层，底部实体压边 + 球面渐变 + 顶部细微内高光 -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#0A3B99" />
+            <corners android:radius="17dp" />
+        </shape>
+    </item>
+    <item android:bottom="1.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#3B8BFF"
+                android:centerColor="#1C6FF0"
+                android:endColor="#1156CE" />
+            <corners android:radius="17dp" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="0.8dp" android:right="1dp" android:bottom="12dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#52FFFFFF"
+                android:centerColor="#14FFFFFF"
+                android:endColor="#00FFFFFF" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

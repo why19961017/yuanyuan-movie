@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Obsidian Liquid Glass × Warm Amber Cinema Palette -->
+    <color name="ink_bg">#090A0F</color>
+    <color name="ink_surface">#141722</color>
+    <color name="ink_surface_2">#1C2030</color>
+    <color name="ink_surface_3">#272C40</color>
+    <color name="ink_stroke">#26FFFFFF</color>
+
+    <color name="gold">#FFA563</color>
+    <color name="gold_text">#FFC187</color>
+    <color name="gold_deep">#E87243</color>
+    <color name="gold_soft">#33F28D52</color>
+    <color name="gold_line">#70FFA563</color>
+
+    <color name="text_primary">#F7F8FC</color>
+    <color name="text_secondary">#B0B7CC</color>
+    <color name="text_tertiary">#78819C</color>
+    <color name="text_disabled">#495066</color>
+
+    <color name="green">#4CD994</color>
+    <color name="red">#FF6461</color>
+    <color name="white">#FFFFFF</color>
+    <color name="image_accent">#FFC187</color>
+    <color name="profile_cache_icon">#FF8AA4</color>
+    <color name="profile_about_icon">#7AB8FF</color>
+    <color name="black">#06070B</color>
+    <color name="player_night">#06070B</color>
+    <color name="player_meta">#A6AFC4</color>
+    <color name="player_chip_text">#EEF1FA</color>
+    <color name="player_episode_text">#D5DBE8</color>
+    <color name="transparent">#00000000</color>
+    <color name="scrim">#9905060A</color>
+    <color name="scrim_strong">#E005060A</color>
+    <color name="glass">#B3171B28</color>
+    <color name="glass_bright">#29FFFFFF</color>
+    <color name="ripple">#24FFA563</color>
+
+    <!-- 覆盖 Media3 控制器默认黑底：控制层只保留按钮与进度条 -->
+    <color name="exo_black_opacity_60">#00000000</color>
+    <color name="exo_bottom_bar_background">#00000000</color>
+</resources>

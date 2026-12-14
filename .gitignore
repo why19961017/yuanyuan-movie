@@ -1,0 +1,28 @@
+# Gradle & Android build artifacts
+.gradle/
+build/
+app/build/
+local.properties
+captures/
+.cxx/
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Release packages, archives, unpack dirs & signing secrets
+*.apk
+*.aab
+*.zip
+*.log
+*.hprof
+apk_unpacked/
+android-cli/
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pem
+outputs/

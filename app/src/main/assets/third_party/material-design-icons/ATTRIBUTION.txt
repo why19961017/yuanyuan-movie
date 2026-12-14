@@ -1,0 +1,17 @@
+Google Material Design Icons — Material Icons Round 4.0.0
+https://github.com/google/material-design-icons/tree/b3f05bfbf4329a5b63f50a720f867c2bac163f98
+License: Apache License, Version 2.0. See LICENSE.txt in this directory.
+
+Modified for Yuanyuan Movie: each 24px.svg was converted into an Android
+VectorDrawable using the original visible path, transparent placeholder
+elements omitted, with a white fill for the existing tint system. Numeric
+separators have been expanded. No geometry was redrawn.
+
+ic_player_rotate.xml : src/device/screen_rotation/materialiconsround/24px.svg
+ic_stretch.xml : src/action/aspect_ratio/materialiconsround/24px.svg
+ic_player_pip.xml : src/action/picture_in_picture_alt/materialiconsround/24px.svg
+ic_player_sleep.xml : src/image/timer/materialiconsround/24px.svg
+ic_player_lock.xml : src/action/lock/materialiconsround/24px.svg
+ic_player_unlock.xml : src/action/lock_open/materialiconsround/24px.svg
+ic_player_prev.xml : src/av/skip_previous/materialiconsround/24px.svg
+ic_player_next.xml : src/av/skip_next/materialiconsround/24px.svg

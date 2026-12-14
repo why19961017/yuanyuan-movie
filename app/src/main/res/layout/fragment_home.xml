@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/transparent"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/refresh"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <com.yuanyuan.movie.widget.AdaptiveGridView
+            android:id="@+id/discoverList"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            android:paddingBottom="@dimen/tab_content_bottom_space"
+            android:scrollbars="none" />
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+    <LinearLayout
+        android:id="@+id/loadingState"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="120dp"
+        android:paddingBottom="80dp"
+        android:visibility="gone">
+
+        <ProgressBar
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:indeterminateTint="?attr/yyAccent" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="正在加载今日资源…"
+            android:textColor="?attr/yyTextSecondary"
+            android:textSize="12.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/emptyState"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="120dp"
+        android:paddingBottom="80dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:alpha="0.45"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_source"
+            app:tint="?attr/yyTextSecondary" />
+
+        <TextView
+            android:id="@+id/tvHomeError"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="片源暂时没有响应"
+            android:textColor="?attr/yyTextPrimary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:text="下拉刷新，或到「我的 → 片源管理」换一个源"
+            android:textColor="?attr/yyTextTertiary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btnRetryHome"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginTop="18dp"
+            android:background="?attr/yyBgChipAccent"
+            android:clickable="true"
+            android:focusable="true"
+            android:fontFamily="sans-serif-medium"
+            android:gravity="center"
+            android:minWidth="124dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="重新加载"
+            android:textColor="?attr/yyAccentText"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- 顶部无边框悬浮区：静止时完全融入冰川天空（无白底板、无硬底线）；滚动时平滑演变为灵动双液态玻璃岛 -->
+    <FrameLayout
+        android:id="@+id/homeHeaderOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <View
+            android:id="@+id/homeTopFade"
+            android:layout_width="match_parent"
+            android:layout_height="76dp"
+            android:alpha="0"
+            android:background="?attr/yyBgTopFade"
+            android:clickable="false"
+            android:focusable="false"
+            android:importantForAccessibility="no" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipChildren="false"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:paddingBottom="6dp">
+
+            <LinearLayout
+                android:id="@+id/homeTopBar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingStart="20dp"
+                android:paddingTop="12dp"
+                android:paddingEnd="76dp"
+                android:paddingBottom="6dp">
+
+                <LinearLayout
+                    android:id="@+id/homeBrandTitleGroup"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:contentDescription="远远影视，点击返回顶部"
+                    android:focusable="true"
+                    android:nextFocusDown="@+id/searchBar"
+                    android:nextFocusRight="@+id/btnProfile"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-black"
+                        android:includeFontPadding="false"
+                        android:letterSpacing="-0.025"
+                        android:text="@string/app_name"
+                        android:textColor="?attr/yyTextPrimary"
+                        android:textSize="26sp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:includeFontPadding="false"
+                        android:letterSpacing="0.08"
+                        android:text="@string/slogan"
+                        android:textColor="?attr/yyTextTertiary"
+                        android:textSize="11sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.yuanyuan.movie.ui.GlassBlurView
+                android:id="@+id/searchGlassCapsule"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginStart="18dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="18dp"
+                android:layout_marginBottom="4dp"
+                android:elevation="10dp">
+
+                <LinearLayout
+                    android:id="@+id/searchBar"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:clickable="true"
+                    android:contentDescription="@string/search_hint"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:nextFocusDown="@+id/discoverList"
+                    android:nextFocusRight="@+id/btnProfile"
+                    android:nextFocusUp="@+id/homeBrandTitleGroup"
+                    android:orientation="horizontal"
+                    android:paddingStart="16dp"
+                    android:paddingEnd="9dp">
+
+                    <ImageView
+                        android:layout_width="17dp"
+                        android:layout_height="17dp"
+                        android:importantForAccessibility="no"
+                        android:src="@drawable/ic_search"
+                        app:tint="?attr/yyAccentText" />
+
+                    <TextView
+                        android:id="@+id/tvSearchHint"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="1"
+                        android:ellipsize="end"
+                        android:maxLines="1"
+                        android:text="@string/search_hint"
+                        android:textColor="?attr/yyTextSecondary"
+                        android:textSize="14sp" />
+
+                    <TextView
+                        android:id="@+id/btnSearchQuick"
+                        android:layout_width="wrap_content"
+                        android:layout_height="32dp"
+                        android:background="?attr/yyBgChipAccent"
+                        android:clickable="true"
+                        android:contentDescription="快捷搜索"
+                        android:focusable="true"
+                        android:fontFamily="sans-serif-medium"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:nextFocusDown="@+id/discoverList"
+                        android:nextFocusRight="@+id/btnProfile"
+                        android:paddingStart="13dp"
+                        android:paddingEnd="13dp"
+                        android:text="搜索"
+                        android:textColor="?attr/yyAccentText"
+                        android:textSize="11.5sp" />
+                </LinearLayout>
+            </com.yuanyuan.movie.ui.GlassBlurView>
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/btnProfile"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:layout_gravity="top|end"
+            android:layout_marginTop="11dp"
+            android:layout_marginEnd="18dp"
+            android:background="?attr/yyBgHomeAvatar"
+            android:clickable="true"
+            android:contentDescription="我的"
+            android:elevation="?attr/yyHomeAvatarElevation"
+            android:focusable="true"
+            android:nextFocusDown="@+id/discoverList"
+            android:nextFocusLeft="@+id/searchBar">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivHomeSkin"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center"
+                android:importantForAccessibility="no"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_brand_swirl"
+                app:shapeAppearanceOverlay="@style/Shape.Circle"
+                app:strokeColor="?attr/yyAvatarBorder"
+                app:strokeWidth="0dp" />
+        </FrameLayout>
+    </FrameLayout>
+</FrameLayout>

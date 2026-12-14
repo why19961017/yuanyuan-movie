@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 顶部状态栏无硬边羽化浅雾：仅在滚动时柔和托底状态栏时间电量，杜绝硬直分割线 -->
+    <gradient
+        android:angle="270"
+        android:startColor="#D8EAF4FE"
+        android:centerColor="#7CEAF4FE"
+        android:endColor="#00EAF4FE" />
+</shape>

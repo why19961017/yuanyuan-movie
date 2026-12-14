@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="page_padding">18dp</dimen>
+    <dimen name="card_radius">14dp</dimen>
+    <dimen name="chip_radius">18dp</dimen>
+    <dimen name="catalog_max_width">1240dp</dimen>
+    <dimen name="dock_max_width">480dp</dimen>
+    <dimen name="detail_max_width">900dp</dimen>
+    <dimen name="settings_max_width">640dp</dimen>
+    <dimen name="nav_label_size">10sp</dimen>
+    <dimen name="poster_title_size">13sp</dimen>
+    <dimen name="poster_metadata_size">10.5sp</dimen>
+    <dimen name="tab_content_bottom_space">98dp</dimen>
+    <dimen name="profile_bottom_space">108dp</dimen>
+    <dimen name="related_posters_height">208dp</dimen>
+
+    <!-- 覆盖 Media3 默认控制器高度，减少控制层占屏面积 -->
+    <dimen name="exo_styled_bottom_bar_height">34dp</dimen>
+    <dimen name="exo_styled_progress_layout_height">24dp</dimen>
+    <dimen name="exo_styled_progress_margin_bottom">0dp</dimen>
+    <dimen name="exo_icon_size">48dp</dimen>
+</resources>

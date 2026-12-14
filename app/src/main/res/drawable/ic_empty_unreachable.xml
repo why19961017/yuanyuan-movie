@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Heroicons v2.2.0 / 24 Outline / signal-slash.svg (MIT). See assets/third_party/heroicons/LICENSE.txt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.5"
+        android:pathData="m3 3 8.735 8.735 m0 0 a0.374 0.374 0 1 1 0.53 0.53 m-0.53 -0.53 0.53 0.53 m0 0 L21 21 M14.652 9.348 a3.75 3.75 0 0 1 0 5.304 m2.121 -7.425 a6.75 6.75 0 0 1 0 9.546 m2.121 -11.667 c3.808 3.807 3.808 9.98 0 13.788 m-9.546 -4.242 a3.733 3.733 0 0 1 -1.06 -2.122 m-1.061 4.243 a6.75 6.75 0 0 1 -1.625 -6.929 m-0.496 9.05 c-3.068 -3.067 -3.664 -7.67 -1.79 -11.334 M12 12 h0.008 v0.008 H12 V12 Z" />
+</vector>

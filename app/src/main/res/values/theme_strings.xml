@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="theme_title">界面主题</string>
+    <string name="theme_liquid_glass">液态玻璃</string>
+    <string name="theme_cream">奶油白</string>
+    <string name="theme_obsidian">暗夜曜石</string>
+    <string name="theme_glass">暗夜曜石</string>
+</resources>

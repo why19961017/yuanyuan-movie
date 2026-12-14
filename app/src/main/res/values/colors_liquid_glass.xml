@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 浅色液态玻璃色阶：冰川冷白画布 + 光学蓝宝石主色 + 冷海军蓝清晰描边 -->
+    <color name="lg_bg">#EEF4FB</color>
+    <color name="lg_surface">#74FFFFFF</color>
+    <color name="lg_surface_2">#CCF0F7FF</color>
+    <color name="lg_surface_3">#140F2042</color>
+    <color name="lg_stroke">#220F2042</color>
+
+    <color name="lg_accent">#1668E8</color>
+    <color name="lg_accent_text">#0F52BA</color>
+    <color name="lg_accent_deep">#0D47A1</color>
+    <color name="lg_accent_soft">#221668E8</color>
+    <color name="lg_accent_line">#521668E8</color>
+    <color name="lg_on_accent">#FFFFFF</color>
+
+    <color name="lg_text_primary">#1C2024</color>
+    <color name="lg_text_secondary">#4B586B</color>
+    <color name="lg_text_tertiary">#6C7A8E</color>
+    <color name="lg_text_disabled">#98A6B8</color>
+
+    <color name="lg_green">#15803D</color>
+    <color name="lg_red">#C62828</color>
+    <color name="lg_glass">#62FFFFFF</color>
+    <color name="lg_glass_bright">#8CFFFFFF</color>
+    <color name="lg_ripple">#201668E8</color>
+    <color name="lg_profile_cache_icon">#BE123C</color>
+    <color name="lg_profile_about_icon">#0F52BA</color>
+    <color name="lg_avatar_border">#2B0F2042</color>
+
+    <dimen name="lg_home_avatar_elevation">3dp</dimen>
+    <dimen name="lg_profile_avatar_elevation">4dp</dimen>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 电视启动横幅：xhdpi 为 320 × 180，图标与首页共用同一资源。 -->
+    <item>
+        <shape android:shape="rectangle">
+            <size android:width="160dp" android:height="90dp" />
+            <gradient
+                android:angle="315"
+                android:startColor="#F7FBFF"
+                android:endColor="#DCEEFF" />
+        </shape>
+    </item>
+    <item
+        android:width="66dp"
+        android:height="66dp"
+        android:gravity="center">
+        <bitmap
+            android:filter="true"
+            android:gravity="fill"
+            android:src="@drawable/ic_brand_swirl" />
+    </item>
+</layer-list>

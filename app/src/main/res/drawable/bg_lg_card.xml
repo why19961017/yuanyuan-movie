@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 接触阴影底边 + 半透浅色晶体 + 14% 冷海军蓝清晰描边 + 顶部白色内高光 -->
+    <item android:top="1.5dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#110F2042" />
+            <corners android:radius="22dp" />
+        </shape>
+    </item>
+    <item android:bottom="1.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#74FFFFFF"
+                android:endColor="#4CEBF4FF" />
+            <stroke
+                android:width="1dp"
+                android:color="#220F2042" />
+            <corners android:radius="21dp" />
+        </shape>
+    </item>
+    <item android:left="1dp" android:top="1dp" android:right="1dp" android:bottom="2.5dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#CCFFFFFF"
+                android:centerColor="#14FFFFFF"
+                android:endColor="#00FFFFFF" />
+            <corners android:radius="20dp" />
+        </shape>
+    </item>
+</layer-list>

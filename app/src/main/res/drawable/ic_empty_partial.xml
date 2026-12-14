@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Heroicons v2.2.0 / 24 Outline / exclamation-circle.svg (MIT). See assets/third_party/heroicons/LICENSE.txt. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.5"
+        android:pathData="M12 9 v3.75 m9 -0.75 a9 9 0 1 1 -18 0 9 9 0 0 1 18 0 Zm-9 3.75 h0.008 v0.008 H12 v-0.008 Z" />
+</vector>
